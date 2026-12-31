@@ -1,0 +1,6 @@
+Bu dosya sadece daha fazla trajedi için var.
+
+2^10 = 1024
+Hikaye: İki sayı, on kez kendini çoğalttı ve 1024 tane kederli kopya doğurdu. Her biri diğerinden daha yalnız.
+
+Son.
